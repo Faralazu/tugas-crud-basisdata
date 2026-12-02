@@ -1,0 +1,18 @@
+# Environment & rahasia
+.env
+perpus-php/config/local.php
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+
+# File tugas / OS yang tidak perlu di-commit
+*.pdf
+Screenshot *.png
+.DS_Store
+Thumbs.db
